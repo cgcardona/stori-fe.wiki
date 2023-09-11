@@ -2,8 +2,7 @@
 
 Welcome to the stori-fe wiki!
 
-## Resource
+## Table of Contents
 
-- `tmux`
-  - [`tmux` man page](https://man7.org/linux/man-pages/man1/tmux.1.html)
-  - [tmux cheatsheet](https://tmuxcheatsheet.com/)
+- [tmux](https://github.com/cgcardona/stori-fe/wiki/TMux)
+
